@@ -1,0 +1,29 @@
+# mergebot settings — read from the default branch only. Every key has a default;
+# see https://github.com/ktaleb/mergebot/blob/main/docs/config.md
+
+# The checks that must be green before a PR is reviewed or merged: your CI jobs' names.
+required_checks: ["test", "lint"]
+
+# The workflow that runs them. It must ALSO accept `workflow_dispatch`.
+ci_workflow: "ci.yml"
+
+# Paths an automated decision never covers alone (the bot always adds .github/**,
+# mergebot.yml and lockfiles). Example:
+# never:
+#   - reason: changes the database
+#     paths: ["db/migrations/**"]
+never: []
+
+# How the fixers check their work (also the only commands the auto-fixer may run).
+commands:
+  install: "npm install"
+  check: ["npm run lint", "npm test"]
+
+# A person ticks "approve" on the board before a reviewed PR merges.
+require_approval: true
+
+# Per UTC day. Your own Claude plan or API key pays for these.
+budgets: { reviews: 20, conflict_fixes: 5, auto_fixes: 4 }
+
+# on_request: only when you tick "fix it" · automatic: red PRs are sent by themselves
+auto_fix: on_request
