@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "day": "2026-12-04",
+  "spent": {
+    "reviews": 0,
+    "conflict_fixes": 0,
+    "auto_fixes": 0
+  },
+  "sent": {},
+  "train": null,
+  "queue": [],
+  "departures": [],
+  "board": {
+    "number": null,
+    "lastHash": null,
+    "lastTicks": {}
+  },
+  "health": {
+    "at": "2026-12-04T23:34:03.311Z",
+    "lines": [
+      "No Claude token: add a repository secret `CLAUDE_CODE_OAUTH_TOKEN` (from `claude setup-token`) or `ANTHROPIC_API_KEY`. Settings → Secrets and variables → Actions."
+    ]
+  },
+  "failures": 0
+}
