@@ -2,18 +2,36 @@
   "version": 1,
   "day": "2026-12-04",
   "spent": {
-    "reviews": 0,
+    "reviews": 1,
     "conflict_fixes": 0,
     "auto_fixes": 0
   },
-  "sent": {},
+  "sent": {
+    "1": {
+      "review": [
+        {
+          "head": "d2bb5fcc341f94c60c21c35880a8c421eea6882d",
+          "at": "2026-12-04T23:34:22.203Z"
+        }
+      ],
+      "conflicts": [],
+      "fix": [],
+      "fixAttempts": 0
+    }
+  },
   "train": null,
   "queue": [],
   "departures": [],
   "board": {
-    "number": null,
-    "lastHash": null,
-    "lastTicks": {}
+    "number": 2,
+    "lastHash": "33e17a3d32bd831d991222eb3ce879db813853b469cf47debaeb03f4324ee79e",
+    "lastTicks": {
+      "ctl:pause": false,
+      "ctl:run-now": false,
+      "pr:1:urgent": false,
+      "pr:1:hold": false
+    },
+    "heads": {}
   },
   "health": {
     "at": "2026-12-04T23:34:03.311Z",
