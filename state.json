@@ -24,14 +24,15 @@
   "departures": [],
   "board": {
     "number": 2,
-    "lastHash": "33e17a3d32bd831d991222eb3ce879db813853b469cf47debaeb03f4324ee79e",
+    "lastHash": "016927a3acb470a51a2ff3dee3fe6baea012240640bb22da8c95ab6afe1ca60d",
     "lastTicks": {
       "ctl:pause": false,
       "ctl:run-now": false,
-      "pr:1:urgent": false,
-      "pr:1:hold": false
+      "pr:1:review": false
     },
-    "heads": {}
+    "heads": {
+      "1": "d2bb5fcc341f94c60c21c35880a8c421eea6882d"
+    }
   },
   "health": {
     "at": "2026-12-04T23:34:03.311Z",
