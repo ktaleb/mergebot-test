@@ -6,36 +6,24 @@
     "conflict_fixes": 0,
     "auto_fixes": 0
   },
-  "sent": {
-    "1": {
-      "review": [
-        {
-          "head": "d2bb5fcc341f94c60c21c35880a8c421eea6882d",
-          "at": "2026-12-04T23:34:22.203Z"
-        }
-      ],
-      "conflicts": [],
-      "fix": [],
-      "fixAttempts": 0
-    }
-  },
+  "sent": {},
   "train": null,
   "queue": [],
   "departures": [],
   "board": {
     "number": 2,
-    "lastHash": "016927a3acb470a51a2ff3dee3fe6baea012240640bb22da8c95ab6afe1ca60d",
+    "lastHash": "13e3a12cd12d965abf0a34df719d99ee6ab1c377675de8fc956ab3010f4f3b9a",
     "lastTicks": {
       "ctl:pause": false,
-      "ctl:run-now": false,
-      "pr:1:review": false
+      "ctl:run-now": false
     },
     "heads": {
       "1": "d2bb5fcc341f94c60c21c35880a8c421eea6882d"
     }
   },
   "health": {
-    "at": "2026-12-04T23:34:03.311Z",
+    "key": "false/true",
+    "at": "2026-12-04T23:36:39.112Z",
     "lines": [
       "No Claude token: add a repository secret `CLAUDE_CODE_OAUTH_TOKEN` (from `claude setup-token`) or `ANTHROPIC_API_KEY`. Settings → Secrets and variables → Actions."
     ]
