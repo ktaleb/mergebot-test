@@ -1,0 +1,6 @@
+{
+  "name": "mergebot-test",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test test/*.test.mjs", "lint": "node scripts/lint.mjs" }
+}
