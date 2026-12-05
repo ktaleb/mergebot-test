@@ -32,20 +32,22 @@
   ],
   "board": {
     "number": 2,
-    "lastHash": "b9c0589009b65dba61aa1573f7c7d7f1aeb58f12bf07cd75def9248a4b4aabb0",
+    "lastHash": "4b9d71f0eae453c12997962c8393805289a65b4eae5741c82a100c377088fbda",
     "lastTicks": {
       "ctl:pause": false,
       "ctl:run-now": false,
       "ctl:auto-8h": false,
       "ctl:auto-forever": false,
-      "pr:4:urgent": false,
-      "pr:4:hold": false
+      "pr:4:approve": false
     },
     "heads": {
-      "1": "d2bb5fcc341f94c60c21c35880a8c421eea6882d"
+      "1": "d2bb5fcc341f94c60c21c35880a8c421eea6882d",
+      "4": "5e9b0cf01736cf15c71166ed88ae8603ac5a0a9c"
     },
-    "readAt": "2026-12-05T20:40:51.917Z",
-    "shownAt": {}
+    "readAt": "2026-12-05T20:41:49.546Z",
+    "shownAt": {
+      "4": "2026-12-05T20:41:49.546Z"
+    }
   },
   "health": {
     "key": "true/true",
@@ -54,12 +56,14 @@
   },
   "failures": 0,
   "commands": {
-    "since": "2026-12-05T20:35:45.578Z",
+    "since": "2026-12-05T20:36:45.001Z",
     "done": [
       7444878627
     ]
   },
   "depMerged": [],
   "based": {},
-  "notified": []
+  "notified": [
+    "pr:4:approve:5e9b0cf01736cf15c71166ed88ae8603ac5a0a9c"
+  ]
 }
