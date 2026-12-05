@@ -2,11 +2,23 @@
   "version": 1,
   "day": "2026-12-05",
   "spent": {
-    "reviews": 2,
+    "reviews": 3,
     "conflict_fixes": 0,
     "auto_fixes": 0
   },
-  "sent": {},
+  "sent": {
+    "4": {
+      "review": [
+        {
+          "head": "5e9b0cf01736cf15c71166ed88ae8603ac5a0a9c",
+          "at": "2026-12-05T20:40:48.735Z"
+        }
+      ],
+      "conflicts": [],
+      "fix": [],
+      "fixAttempts": 0
+    }
+  },
   "train": null,
   "queue": [],
   "departures": [
@@ -20,21 +32,20 @@
   ],
   "board": {
     "number": 2,
-    "lastHash": "6af778b7a72a03ad37a328966cacf725ac7c212d501e40c4ebe3f00e77fdd46b",
+    "lastHash": "b9c0589009b65dba61aa1573f7c7d7f1aeb58f12bf07cd75def9248a4b4aabb0",
     "lastTicks": {
       "ctl:pause": false,
       "ctl:run-now": false,
       "ctl:auto-8h": false,
-      "ctl:auto-forever": false
+      "ctl:auto-forever": false,
+      "pr:4:urgent": false,
+      "pr:4:hold": false
     },
     "heads": {
-      "1": "d2bb5fcc341f94c60c21c35880a8c421eea6882d",
-      "3": "60d0cf8ea5750feda4c0b50e9030b40b13aa6efc"
+      "1": "d2bb5fcc341f94c60c21c35880a8c421eea6882d"
     },
-    "readAt": "2026-12-05T20:38:16.030Z",
-    "shownAt": {
-      "3": "2026-12-05T20:28:22.203Z"
-    }
+    "readAt": "2026-12-05T20:40:51.917Z",
+    "shownAt": {}
   },
   "health": {
     "key": "true/true",
@@ -43,7 +54,7 @@
   },
   "failures": 0,
   "commands": {
-    "since": "2026-12-05T20:33:08.997Z",
+    "since": "2026-12-05T20:35:45.578Z",
     "done": [
       7444878627
     ]
