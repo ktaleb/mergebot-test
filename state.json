@@ -2,7 +2,7 @@
   "version": 1,
   "day": "2026-12-05",
   "spent": {
-    "reviews": 1,
+    "reviews": 2,
     "conflict_fixes": 0,
     "auto_fixes": 0
   },
@@ -12,6 +12,10 @@
         {
           "head": "60d0cf8ea5750feda4c0b50e9030b40b13aa6efc",
           "at": "2026-12-05T20:27:40.261Z"
+        },
+        {
+          "head": "60d0cf8ea5750feda4c0b50e9030b40b13aa6efc",
+          "at": "2026-12-05T20:30:47.297Z"
         }
       ],
       "conflicts": [],
@@ -24,19 +28,20 @@
   "departures": [],
   "board": {
     "number": 2,
-    "lastHash": "4e5d8198f53a6a65a77bb9e5eb6364bcc3a83c60a76a58b6d9a90743a4adb13b",
+    "lastHash": "dfbd98002ae47ce3384bb1bf5859fa1797d7aac17b3dec379bf8d7a2e3f3d5ad",
     "lastTicks": {
       "ctl:pause": false,
       "ctl:run-now": false,
       "ctl:auto-8h": false,
       "ctl:auto-forever": false,
-      "pr:3:review": false
+      "pr:3:urgent": false,
+      "pr:3:hold": false
     },
     "heads": {
       "1": "d2bb5fcc341f94c60c21c35880a8c421eea6882d",
       "3": "60d0cf8ea5750feda4c0b50e9030b40b13aa6efc"
     },
-    "readAt": "2026-12-05T20:28:22.203Z",
+    "readAt": "2026-12-05T20:30:50.302Z",
     "shownAt": {
       "3": "2026-12-05T20:28:22.203Z"
     }
@@ -48,12 +53,12 @@
   },
   "failures": 0,
   "commands": {
-    "since": "2026-12-05T20:23:18.400Z",
-    "done": []
+    "since": "2026-12-05T20:25:43.909Z",
+    "done": [
+      7444878627
+    ]
   },
   "depMerged": [],
   "based": {},
-  "notified": [
-    "pr:3:review:60d0cf8ea5750feda4c0b50e9030b40b13aa6efc"
-  ]
+  "notified": []
 }
