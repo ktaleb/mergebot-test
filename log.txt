@@ -24,3 +24,6 @@
 === 2026-12-05 run 47566795839
 2026-12-05T20:40:50Z #4: sent for a full review at 5e9b0cf01736
 === 2026-12-05 run 47566894292
+=== 2026-12-05 run 47568863349
+2026-12-05T21:02:46Z #4: approved by @ktaleb at 5e9b0cf01736
+2026-12-05T21:02:53Z watching CI run(s) 47568903822; the loop wakes when one finishes
