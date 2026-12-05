@@ -24,20 +24,22 @@
   "departures": [],
   "board": {
     "number": 2,
-    "lastHash": "a602ea126fcfca7d4f3f9df5d6d7c12409313560605d290b5ec6a3ca63bc63b3",
+    "lastHash": "4e5d8198f53a6a65a77bb9e5eb6364bcc3a83c60a76a58b6d9a90743a4adb13b",
     "lastTicks": {
       "ctl:pause": false,
       "ctl:run-now": false,
       "ctl:auto-8h": false,
       "ctl:auto-forever": false,
-      "pr:3:urgent": false,
-      "pr:3:hold": false
+      "pr:3:review": false
     },
     "heads": {
-      "1": "d2bb5fcc341f94c60c21c35880a8c421eea6882d"
+      "1": "d2bb5fcc341f94c60c21c35880a8c421eea6882d",
+      "3": "60d0cf8ea5750feda4c0b50e9030b40b13aa6efc"
     },
-    "readAt": "2026-12-05T20:27:44.730Z",
-    "shownAt": {}
+    "readAt": "2026-12-05T20:28:22.203Z",
+    "shownAt": {
+      "3": "2026-12-05T20:28:22.203Z"
+    }
   },
   "health": {
     "key": "true/true",
@@ -46,10 +48,12 @@
   },
   "failures": 0,
   "commands": {
-    "since": "2026-12-05T20:22:38.016Z",
+    "since": "2026-12-05T20:23:18.400Z",
     "done": []
   },
   "depMerged": [],
   "based": {},
-  "notified": []
+  "notified": [
+    "pr:3:review:60d0cf8ea5750feda4c0b50e9030b40b13aa6efc"
+  ]
 }
