@@ -12,14 +12,15 @@
   "departures": [],
   "board": {
     "number": 2,
-    "lastHash": "8a99119766c397cb3a6041cae06611d725a28a64304f7197f0f4d2678bbbc37d",
+    "lastHash": "057b6e1793b22d1dd7f3a41e810f0af565fcd58047a3697d265a68064ee31066",
     "lastTicks": {
       "ctl:pause": false,
       "ctl:run-now": false
     },
     "heads": {
       "1": "d2bb5fcc341f94c60c21c35880a8c421eea6882d"
-    }
+    },
+    "readAt": "2026-12-05T20:16:44.002Z"
   },
   "health": {
     "key": "false/true",
@@ -28,5 +29,5 @@
       "No Claude token: add a repository secret `CLAUDE_CODE_OAUTH_TOKEN` (from `claude setup-token`) or `ANTHROPIC_API_KEY`. Settings → Secrets and variables → Actions."
     ]
   },
-  "failures": 0
+  "failures": 1
 }
