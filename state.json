@@ -2,32 +2,54 @@
   "version": 1,
   "day": "2026-12-05",
   "spent": {
-    "reviews": 0,
+    "reviews": 1,
     "conflict_fixes": 0,
     "auto_fixes": 0
   },
-  "sent": {},
+  "sent": {
+    "3": {
+      "review": [
+        {
+          "head": "60d0cf8ea5750feda4c0b50e9030b40b13aa6efc",
+          "at": "2026-12-05T20:27:40.261Z"
+        }
+      ],
+      "conflicts": [],
+      "fix": [],
+      "fixAttempts": 0
+    }
+  },
   "train": null,
   "queue": [],
   "departures": [],
   "board": {
     "number": 2,
-    "lastHash": "057b6e1793b22d1dd7f3a41e810f0af565fcd58047a3697d265a68064ee31066",
+    "lastHash": "a602ea126fcfca7d4f3f9df5d6d7c12409313560605d290b5ec6a3ca63bc63b3",
     "lastTicks": {
       "ctl:pause": false,
-      "ctl:run-now": false
+      "ctl:run-now": false,
+      "ctl:auto-8h": false,
+      "ctl:auto-forever": false,
+      "pr:3:urgent": false,
+      "pr:3:hold": false
     },
     "heads": {
       "1": "d2bb5fcc341f94c60c21c35880a8c421eea6882d"
     },
-    "readAt": "2026-12-05T20:16:44.002Z"
+    "readAt": "2026-12-05T20:27:44.730Z",
+    "shownAt": {}
   },
   "health": {
-    "key": "false/true",
-    "at": "2026-12-04T23:36:39.112Z",
-    "lines": [
-      "No Claude token: add a repository secret `CLAUDE_CODE_OAUTH_TOKEN` (from `claude setup-token`) or `ANTHROPIC_API_KEY`. Settings → Secrets and variables → Actions."
-    ]
+    "key": "true/true",
+    "at": "2026-12-05T20:27:41.867Z",
+    "lines": []
   },
-  "failures": 1
+  "failures": 0,
+  "commands": {
+    "since": "2026-12-05T20:22:38.016Z",
+    "done": []
+  },
+  "depMerged": [],
+  "based": {},
+  "notified": []
 }
