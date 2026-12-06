@@ -2,7 +2,7 @@
   "version": 1,
   "day": "2026-12-06",
   "spent": {
-    "reviews": 5,
+    "reviews": 7,
     "conflict_fixes": 3,
     "auto_fixes": 1
   },
@@ -20,6 +20,34 @@
           "at": "2026-12-06T01:43:37.586Z"
         }
       ],
+      "fix": [],
+      "fixAttempts": 0
+    },
+    "11": {
+      "review": [
+        {
+          "head": "38f382d2607e2baa420f2945f4f0507e74e04479",
+          "at": "2026-12-06T04:35:01.474Z"
+        }
+      ],
+      "conflicts": [],
+      "fix": [],
+      "fixAttempts": 0
+    },
+    "12": {
+      "review": [
+        {
+          "head": "65565e8445caafd9dda028125a417fc61e509d17",
+          "at": "2026-12-06T04:35:02.981Z"
+        }
+      ],
+      "conflicts": [],
+      "fix": [],
+      "fixAttempts": 0
+    },
+    "13": {
+      "review": [],
+      "conflicts": [],
       "fix": [],
       "fixAttempts": 0
     }
@@ -59,19 +87,25 @@
   ],
   "board": {
     "number": 2,
-    "lastHash": "b67db3b47badcb6ae63a17d0ee393de73ec47052ce9da01f4530c2bbff08e099",
+    "lastHash": "60eeaf89d3b60b6012c8c7e8b348e5fb9287b6ffcfa19bdb6889d18f46e63ce2",
     "lastTicks": {
       "ctl:pause": false,
       "ctl:run-now": false,
       "ctl:auto-8h": false,
       "ctl:auto-forever": false,
-      "pr:10:approve": false
+      "pr:10:approve": false,
+      "pr:13:urgent": false,
+      "pr:13:hold": false,
+      "pr:12:urgent": false,
+      "pr:12:hold": false,
+      "pr:11:urgent": false,
+      "pr:11:hold": false
     },
     "heads": {
       "1": "d2bb5fcc341f94c60c21c35880a8c421eea6882d",
       "10": "fcac1e48cc694ea46c082c3e9894e6e3b0d9d035"
     },
-    "readAt": "2026-12-06T03:56:43.641Z",
+    "readAt": "2026-12-06T04:35:05.728Z",
     "shownAt": {
       "10": "2026-12-06T01:46:14.051Z"
     }
@@ -83,7 +117,7 @@
   },
   "failures": 0,
   "commands": {
-    "since": "2026-12-06T03:51:38.334Z",
+    "since": "2026-12-06T04:29:56.939Z",
     "done": [
       7444878627,
       7448318152,
@@ -93,7 +127,12 @@
     ]
   },
   "depMerged": [],
-  "based": {},
+  "based": {
+    "13": {
+      "a": 12,
+      "branch": "feat/half"
+    }
+  },
   "notified": [
     "pr:10:approve:fcac1e48cc694ea46c082c3e9894e6e3b0d9d035"
   ],
