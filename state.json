@@ -52,7 +52,22 @@
       "fixAttempts": 0
     }
   },
-  "train": null,
+  "train": {
+    "branch": "mergebot/train",
+    "sha": "8dc79e13cf8a2c9c02721687d6c87313cd5dc901",
+    "base": "b6da107825dbbe0299285c5d269da0107da48522",
+    "prs": [
+      {
+        "number": 11,
+        "head": "38f382d2607e2baa420f2945f4f0507e74e04479"
+      },
+      {
+        "number": 12,
+        "head": "65565e8445caafd9dda028125a417fc61e509d17"
+      }
+    ],
+    "started": "2026-12-06T04:56:34.272Z"
+  },
   "queue": [],
   "departures": [
     {
@@ -87,11 +102,11 @@
   ],
   "board": {
     "number": 2,
-    "lastHash": "d9bc0a9785674f0eca40e5cca834d41a09e7c73621d6fdfec594de12cf152410",
+    "lastHash": "b348a0b536716587f0cc6539946ad90a3fa05a113a2cbd1a0fb302fdbd5313af",
     "lastTicks": {
       "ctl:pause": false,
       "ctl:run-now": false,
-      "ctl:auto-8h": false,
+      "ctl:auto-8h": true,
       "ctl:auto-forever": false,
       "pr:12:approve": false,
       "pr:11:approve": false,
@@ -105,7 +120,7 @@
       "11": "38f382d2607e2baa420f2945f4f0507e74e04479",
       "12": "65565e8445caafd9dda028125a417fc61e509d17"
     },
-    "readAt": "2026-12-06T04:36:32.214Z",
+    "readAt": "2026-12-06T04:56:26.339Z",
     "shownAt": {
       "10": "2026-12-06T01:46:14.051Z",
       "11": "2026-12-06T04:36:04.408Z",
@@ -119,7 +134,7 @@
   },
   "failures": 0,
   "commands": {
-    "since": "2026-12-06T04:31:26.621Z",
+    "since": "2026-12-06T04:51:26.064Z",
     "done": [
       7444878627,
       7448318152,
@@ -136,9 +151,28 @@
     }
   },
   "notified": [
-    "pr:12:approve:65565e8445caafd9dda028125a417fc61e509d17",
-    "pr:11:approve:38f382d2607e2baa420f2945f4f0507e74e04479",
     "pr:10:approve:fcac1e48cc694ea46c082c3e9894e6e3b0d9d035"
   ],
-  "recheckStreak": 0
+  "recheckStreak": 0,
+  "auto": {
+    "by": "ktaleb",
+    "at": "2026-12-06T04:56:26.064Z",
+    "until": "2026-12-06T12:56:26.064Z"
+  },
+  "autoApproved": [
+    {
+      "number": 11,
+      "title": "Add cube()",
+      "url": "https://github.com/ktaleb/mergebot-test/pull/11",
+      "head": "38f382d2607e2baa420f2945f4f0507e74e04479",
+      "at": "2026-12-06T04:56:33.976Z"
+    },
+    {
+      "number": 12,
+      "title": "Add half()",
+      "url": "https://github.com/ktaleb/mergebot-test/pull/12",
+      "head": "65565e8445caafd9dda028125a417fc61e509d17",
+      "at": "2026-12-06T04:56:32.694Z"
+    }
+  ]
 }
