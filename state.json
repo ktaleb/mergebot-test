@@ -22,33 +22,18 @@
       ],
       "fix": [],
       "fixAttempts": 0
-    },
-    "13": {
-      "review": [
-        {
-          "head": "e51b5268308905f2a4693c68d99bbd4c62fbeb5b",
-          "at": "2026-12-06T05:07:53.826Z"
-        }
-      ],
-      "conflicts": [],
-      "fix": [],
-      "fixAttempts": 0
     }
   },
-  "train": {
-    "branch": "mergebot/train",
-    "sha": "afc57e53ace80bafb2dfd937668215bada035b9c",
-    "base": "8dc79e13cf8a2c9c02721687d6c87313cd5dc901",
-    "prs": [
-      {
-        "number": 13,
-        "head": "e51b5268308905f2a4693c68d99bbd4c62fbeb5b"
-      }
-    ],
-    "started": "2026-12-06T05:09:08.928Z"
-  },
+  "train": null,
   "queue": [],
   "departures": [
+    {
+      "at": "2026-12-06T05:09:41.699Z",
+      "prs": [
+        13
+      ],
+      "sha": "afc57e53ace80bafb2dfd937668215bada035b9c"
+    },
     {
       "at": "2026-12-06T04:57:02.470Z",
       "prs": [
@@ -89,22 +74,20 @@
   ],
   "board": {
     "number": 2,
-    "lastHash": "ce38b9355808ac305e6c09566443817828a1b6a46399a829d460f3860c6ed498",
+    "lastHash": "231510057e05b7f77a8162af4612650350ed2b142238243f00a45e72ec7f7941",
     "lastTicks": {
       "ctl:pause": false,
       "ctl:run-now": false,
       "ctl:auto-on": true,
       "ctl:auto-seen": false,
-      "pr:10:approve": false,
-      "pr:13:urgent": false,
-      "pr:13:hold": false
+      "pr:10:approve": false
     },
     "heads": {
       "1": "d2bb5fcc341f94c60c21c35880a8c421eea6882d",
       "10": "fcac1e48cc694ea46c082c3e9894e6e3b0d9d035",
       "13": "e51b5268308905f2a4693c68d99bbd4c62fbeb5b"
     },
-    "readAt": "2026-12-06T05:09:13.396Z",
+    "readAt": "2026-12-06T05:09:46.466Z",
     "shownAt": {
       "10": "2026-12-06T01:46:14.051Z",
       "13": "2026-12-06T04:57:31.276Z"
@@ -117,7 +100,7 @@
   },
   "failures": 0,
   "commands": {
-    "since": "2026-12-06T05:04:02.651Z",
+    "since": "2026-12-06T05:04:37.538Z",
     "done": [
       7444878627,
       7448318152,
@@ -139,7 +122,7 @@
   "notified": [
     "pr:10:approve:fcac1e48cc694ea46c082c3e9894e6e3b0d9d035"
   ],
-  "recheckStreak": 0,
+  "recheckStreak": 1,
   "auto": {
     "by": "ktaleb",
     "at": "2026-12-06T04:56:26.064Z",
