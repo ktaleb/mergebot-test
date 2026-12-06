@@ -55,22 +55,7 @@
       "fixAttempts": 0
     }
   },
-  "train": {
-    "branch": "mergebot/train",
-    "sha": "e62e6c367555c5286e10c5b8b3918927706a0583",
-    "base": "4784d2cadbaba7bb56f74f718a7f2aafb526dfd5",
-    "prs": [
-      {
-        "number": 5,
-        "head": "390df2dbdfa955aef6209ed2ea202403afc62d8b"
-      },
-      {
-        "number": 7,
-        "head": "802c4e3fe85684a6589e362831f4de25adf11a65"
-      }
-    ],
-    "started": "2026-12-06T01:03:06.301Z"
-  },
+  "train": null,
   "queue": [],
   "departures": [
     {
@@ -90,20 +75,20 @@
   ],
   "board": {
     "number": 2,
-    "lastHash": "6406d751fd939537d1d1ff48dffc260a9a9359d3f23f2c120e995089b3f7e1e2",
+    "lastHash": "f5d7978cd761b639a671830598dbc35ee09dba3b8ccb53186478bff0cc58bf99",
     "lastTicks": {
       "ctl:pause": false,
       "ctl:run-now": false,
       "ctl:auto-8h": false,
       "ctl:auto-forever": false,
-      "pr:7:urgent": false,
-      "pr:7:hold": false,
       "pr:6:urgent": false,
       "pr:6:hold": false,
-      "pr:5:urgent": false,
-      "pr:5:hold": false,
       "pr:8:urgent": false,
-      "pr:8:hold": false
+      "pr:8:hold": false,
+      "pr:7:urgent": false,
+      "pr:7:hold": false,
+      "pr:5:urgent": false,
+      "pr:5:hold": false
     },
     "heads": {
       "1": "d2bb5fcc341f94c60c21c35880a8c421eea6882d",
@@ -111,7 +96,7 @@
       "6": "8644477ab01a0581d5011d0d76d766a58cf4f9b9",
       "7": "802c4e3fe85684a6589e362831f4de25adf11a65"
     },
-    "readAt": "2026-12-06T01:03:11.181Z",
+    "readAt": "2026-12-06T01:03:45.708Z",
     "shownAt": {
       "5": "2026-12-06T00:24:11.820Z",
       "6": "2026-12-06T00:24:11.820Z",
@@ -125,7 +110,7 @@
   },
   "failures": 0,
   "commands": {
-    "since": "2026-12-06T00:57:55.756Z",
+    "since": "2026-12-06T00:58:36.627Z",
     "done": [
       7444878627,
       7448318152,
@@ -134,5 +119,7 @@
   },
   "depMerged": [],
   "based": {},
-  "notified": []
+  "notified": [
+    "p:055dcd5f8e7bb927"
+  ]
 }
