@@ -7,3 +7,4 @@ export function div(a, b) {
   return a / b;
 }
 export function mod(a, b) { return ((a % b) + b) % b; }
+export function sqr(a) { return a * a; }
