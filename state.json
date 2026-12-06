@@ -73,27 +73,24 @@
   ],
   "board": {
     "number": 2,
-    "lastHash": "054d49ba8f9d518d08ec150f5819262ee1657c42ce5641069c2ba4658e9a3fff",
+    "lastHash": "58585b73810554224186f0dacf09f3d548c9a8443705070353475a1909f3a5c7",
     "lastTicks": {
       "ctl:pause": false,
       "ctl:run-now": false,
       "ctl:auto-on": true,
       "ctl:auto-seen": false,
-      "pr:10:approve": false,
-      "pr:13:urgent": false,
-      "pr:13:hold": false
+      "pr:13:retarget": false,
+      "pr:10:approve": false
     },
     "heads": {
       "1": "d2bb5fcc341f94c60c21c35880a8c421eea6882d",
       "10": "fcac1e48cc694ea46c082c3e9894e6e3b0d9d035",
-      "11": "38f382d2607e2baa420f2945f4f0507e74e04479",
-      "12": "65565e8445caafd9dda028125a417fc61e509d17"
+      "13": "e51b5268308905f2a4693c68d99bbd4c62fbeb5b"
     },
-    "readAt": "2026-12-06T04:57:07.448Z",
+    "readAt": "2026-12-06T04:57:31.276Z",
     "shownAt": {
       "10": "2026-12-06T01:46:14.051Z",
-      "11": "2026-12-06T04:36:04.408Z",
-      "12": "2026-12-06T04:36:04.408Z"
+      "13": "2026-12-06T04:57:31.276Z"
     }
   },
   "health": {
@@ -103,7 +100,7 @@
   },
   "failures": 0,
   "commands": {
-    "since": "2026-12-06T04:51:55.746Z",
+    "since": "2026-12-06T04:52:26.369Z",
     "done": [
       7444878627,
       7448318152,
@@ -112,7 +109,9 @@
       7449397057
     ]
   },
-  "depMerged": [],
+  "depMerged": [
+    12
+  ],
   "based": {
     "13": {
       "a": 12,
@@ -120,9 +119,10 @@
     }
   },
   "notified": [
+    "pr:13:retarget:e51b5268308905f2a4693c68d99bbd4c62fbeb5b",
     "pr:10:approve:fcac1e48cc694ea46c082c3e9894e6e3b0d9d035"
   ],
-  "recheckStreak": 1,
+  "recheckStreak": 2,
   "auto": {
     "by": "ktaleb",
     "at": "2026-12-06T04:56:26.064Z",
