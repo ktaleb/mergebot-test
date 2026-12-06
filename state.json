@@ -74,7 +74,7 @@
   ],
   "board": {
     "number": 2,
-    "lastHash": "231510057e05b7f77a8162af4612650350ed2b142238243f00a45e72ec7f7941",
+    "lastHash": "903a8a39d8275fc5ef5e39e203c74353e6b69c4f594a59daa1bb5d221b8695bb",
     "lastTicks": {
       "ctl:pause": false,
       "ctl:run-now": false,
@@ -84,13 +84,11 @@
     },
     "heads": {
       "1": "d2bb5fcc341f94c60c21c35880a8c421eea6882d",
-      "10": "fcac1e48cc694ea46c082c3e9894e6e3b0d9d035",
-      "13": "e51b5268308905f2a4693c68d99bbd4c62fbeb5b"
+      "10": "fcac1e48cc694ea46c082c3e9894e6e3b0d9d035"
     },
-    "readAt": "2026-12-06T05:09:46.466Z",
+    "readAt": "2026-12-06T05:11:10.988Z",
     "shownAt": {
-      "10": "2026-12-06T01:46:14.051Z",
-      "13": "2026-12-06T04:57:31.276Z"
+      "10": "2026-12-06T01:46:14.051Z"
     }
   },
   "health": {
@@ -100,7 +98,7 @@
   },
   "failures": 0,
   "commands": {
-    "since": "2026-12-06T05:04:37.538Z",
+    "since": "2026-12-06T05:06:06.062Z",
     "done": [
       7444878627,
       7448318152,
@@ -113,16 +111,11 @@
   "depMerged": [
     12
   ],
-  "based": {
-    "13": {
-      "a": 12,
-      "branch": "feat/half"
-    }
-  },
+  "based": {},
   "notified": [
     "pr:10:approve:fcac1e48cc694ea46c082c3e9894e6e3b0d9d035"
   ],
-  "recheckStreak": 1,
+  "recheckStreak": 2,
   "auto": {
     "by": "ktaleb",
     "at": "2026-12-06T04:56:26.064Z",
