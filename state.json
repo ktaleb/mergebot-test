@@ -3,7 +3,7 @@
   "day": "2026-12-06",
   "spent": {
     "reviews": 4,
-    "conflict_fixes": 1,
+    "conflict_fixes": 2,
     "auto_fixes": 1
   },
   "sent": {
@@ -25,7 +25,12 @@
     },
     "10": {
       "review": [],
-      "conflicts": [],
+      "conflicts": [
+        {
+          "key": "255e596732408f6cf74f503bcf20b1f83eab679e@b6da107825dbbe0299285c5d269da0107da48522",
+          "at": "2026-12-06T01:43:37.586Z"
+        }
+      ],
       "fix": [],
       "fixAttempts": 0
     }
@@ -65,25 +70,24 @@
   ],
   "board": {
     "number": 2,
-    "lastHash": "84e2be30db9f729bf2e0b30e2e8c6332f0ade6a9a1a65750a7632b0f28e67f05",
+    "lastHash": "f8b0811b2e5a5315419c1ee2730f3e1efb50d78ef0688badf39f94723467c0d5",
     "lastTicks": {
       "ctl:pause": false,
       "ctl:run-now": false,
       "ctl:auto-8h": false,
       "ctl:auto-forever": false,
-      "pr:6:fix": false,
+      "pr:6:urgent": false,
+      "pr:6:hold": false,
       "pr:10:urgent": false,
-      "pr:10:hold": true
+      "pr:10:hold": false
     },
     "heads": {
       "1": "d2bb5fcc341f94c60c21c35880a8c421eea6882d",
-      "6": "8644477ab01a0581d5011d0d76d766a58cf4f9b9",
-      "9": "4a450627c46f346c45265497b0faff757d4f159e"
+      "6": "8644477ab01a0581d5011d0d76d766a58cf4f9b9"
     },
-    "readAt": "2026-12-06T01:43:06.823Z",
+    "readAt": "2026-12-06T01:43:40.579Z",
     "shownAt": {
-      "6": "2026-12-06T00:24:11.820Z",
-      "9": "2026-12-06T01:35:29.562Z"
+      "6": "2026-12-06T00:24:11.820Z"
     }
   },
   "health": {
@@ -93,18 +97,17 @@
   },
   "failures": 0,
   "commands": {
-    "since": "2026-12-06T01:37:57.803Z",
+    "since": "2026-12-06T01:38:30.911Z",
     "done": [
       7444878627,
       7448318152,
       7448859768,
-      7449273398
+      7449273398,
+      7449397057
     ]
   },
   "depMerged": [],
   "based": {},
-  "notified": [
-    "pr:6:conflict:8644477ab01a0581d5011d0d76d766a58cf4f9b9"
-  ],
-  "recheckStreak": 1
+  "notified": [],
+  "recheckStreak": 2
 }

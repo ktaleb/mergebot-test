@@ -77,3 +77,7 @@
 2026-12-06T01:42:37Z watching CI run(s) 47594470658; the loop wakes when one finishes
 === 2026-12-06 run 47594489309
 2026-12-06T01:43:07Z GitHub is still working out which PRs merge cleanly; looking again in a minute
+=== 2026-12-06 run 47594537949
+2026-12-06T01:43:35Z #10: /mergebot unhold by @ktaleb
+2026-12-06T01:43:39Z #10: sent to the conflict fixer at 255e59673240
+2026-12-06T01:43:41Z GitHub is still working out which PRs merge cleanly; looking again in a minute
