@@ -49,22 +49,7 @@
       ]
     }
   },
-  "train": {
-    "branch": "mergebot/train",
-    "sha": "318ba3d4227493b7a38db870e4a66cfc93e158f4",
-    "base": "4784d2cadbaba7bb56f74f718a7f2aafb526dfd5",
-    "prs": [
-      {
-        "number": 5,
-        "head": "390df2dbdfa955aef6209ed2ea202403afc62d8b"
-      },
-      {
-        "number": 7,
-        "head": "802c4e3fe85684a6589e362831f4de25adf11a65"
-      }
-    ],
-    "started": "2026-12-06T00:34:28.167Z"
-  },
+  "train": null,
   "queue": [],
   "departures": [
     {
@@ -84,7 +69,7 @@
   ],
   "board": {
     "number": 2,
-    "lastHash": "fb111bd196e80e982859bda8f144c5e3cf4326219679f79652a55cddca5ed575",
+    "lastHash": "96234962ae19c2ed3aa7afe9bd3aaa5472b9e81993cf16d7556b7917f1dbb72c",
     "lastTicks": {
       "ctl:pause": false,
       "ctl:run-now": false,
@@ -103,7 +88,7 @@
       "6": "8644477ab01a0581d5011d0d76d766a58cf4f9b9",
       "7": "802c4e3fe85684a6589e362831f4de25adf11a65"
     },
-    "readAt": "2026-12-06T00:34:32.985Z",
+    "readAt": "2026-12-06T00:46:31.688Z",
     "shownAt": {
       "5": "2026-12-06T00:24:11.820Z",
       "6": "2026-12-06T00:24:11.820Z",
@@ -117,7 +102,7 @@
   },
   "failures": 0,
   "commands": {
-    "since": "2026-12-06T00:29:20.384Z",
+    "since": "2026-12-06T00:41:24.464Z",
     "done": [
       7444878627,
       7448318152
@@ -125,5 +110,7 @@
   },
   "depMerged": [],
   "based": {},
-  "notified": []
+  "notified": [
+    "p:266912b7a0efee56"
+  ]
 }
