@@ -1,12 +1,49 @@
 {
   "version": 1,
-  "day": "2026-12-05",
+  "day": "2026-12-06",
   "spent": {
-    "reviews": 3,
+    "reviews": 2,
     "conflict_fixes": 0,
-    "auto_fixes": 0
+    "auto_fixes": 1
   },
-  "sent": {},
+  "sent": {
+    "5": {
+      "review": [
+        {
+          "head": "390df2dbdfa955aef6209ed2ea202403afc62d8b",
+          "at": "2026-12-06T00:23:08.931Z"
+        }
+      ],
+      "conflicts": [],
+      "fix": [],
+      "fixAttempts": 0
+    },
+    "6": {
+      "review": [
+        {
+          "head": "8644477ab01a0581d5011d0d76d766a58cf4f9b9",
+          "at": "2026-12-06T00:23:10.608Z"
+        }
+      ],
+      "conflicts": [],
+      "fix": [],
+      "fixAttempts": 0
+    },
+    "7": {
+      "review": [],
+      "conflicts": [],
+      "fix": [
+        {
+          "head": "bd42114b3973934cc8049dc7d61fdbc6a5e98b21",
+          "at": "2026-12-06T00:23:12.332Z"
+        }
+      ],
+      "fixAttempts": 1,
+      "reruns": [
+        "bd42114b3973934cc8049dc7d61fdbc6a5e98b21:test"
+      ]
+    }
+  },
   "train": null,
   "queue": [],
   "departures": [
@@ -27,17 +64,23 @@
   ],
   "board": {
     "number": 2,
-    "lastHash": "43e20c34ed168478b6a676ab069d100dd5431f50a74b97793cf4d973cc7e7ded",
+    "lastHash": "d2554693418cc96df8eca5e808c44cce1055dde252d78c276934517c77fc1f1a",
     "lastTicks": {
       "ctl:pause": false,
       "ctl:run-now": false,
       "ctl:auto-8h": false,
-      "ctl:auto-forever": false
+      "ctl:auto-forever": false,
+      "pr:7:urgent": false,
+      "pr:7:hold": false,
+      "pr:6:urgent": false,
+      "pr:6:hold": false,
+      "pr:5:urgent": false,
+      "pr:5:hold": false
     },
     "heads": {
       "1": "d2bb5fcc341f94c60c21c35880a8c421eea6882d"
     },
-    "readAt": "2026-12-05T23:14:19.335Z",
+    "readAt": "2026-12-06T00:23:15.301Z",
     "shownAt": {}
   },
   "health": {
@@ -47,9 +90,10 @@
   },
   "failures": 0,
   "commands": {
-    "since": "2026-12-05T23:09:15.524Z",
+    "since": "2026-12-06T00:18:03.624Z",
     "done": [
-      7444878627
+      7444878627,
+      7448318152
     ]
   },
   "depMerged": [],
