@@ -23,17 +23,6 @@
       "fix": [],
       "fixAttempts": 0
     },
-    "9": {
-      "review": [
-        {
-          "head": "4a450627c46f346c45265497b0faff757d4f159e",
-          "at": "2026-12-06T01:34:15.675Z"
-        }
-      ],
-      "conflicts": [],
-      "fix": [],
-      "fixAttempts": 0
-    },
     "10": {
       "review": [],
       "conflicts": [],
@@ -41,20 +30,16 @@
       "fixAttempts": 0
     }
   },
-  "train": {
-    "branch": "mergebot/train",
-    "sha": "b6da107825dbbe0299285c5d269da0107da48522",
-    "base": "9d19da6d67d071d50e07cab7bd88705770be5773",
-    "prs": [
-      {
-        "number": 9,
-        "head": "4a450627c46f346c45265497b0faff757d4f159e"
-      }
-    ],
-    "started": "2026-12-06T01:42:32.857Z"
-  },
+  "train": null,
   "queue": [],
   "departures": [
+    {
+      "at": "2026-12-06T01:43:02.363Z",
+      "prs": [
+        9
+      ],
+      "sha": "b6da107825dbbe0299285c5d269da0107da48522"
+    },
     {
       "at": "2026-12-06T01:11:42.635Z",
       "prs": [
@@ -80,15 +65,13 @@
   ],
   "board": {
     "number": 2,
-    "lastHash": "ec71bf6339b91bbbdb0aa118932fc078e1116e22fbd9399ec88ba29f0b428499",
+    "lastHash": "84e2be30db9f729bf2e0b30e2e8c6332f0ade6a9a1a65750a7632b0f28e67f05",
     "lastTicks": {
       "ctl:pause": false,
       "ctl:run-now": false,
       "ctl:auto-8h": false,
       "ctl:auto-forever": false,
       "pr:6:fix": false,
-      "pr:9:urgent": false,
-      "pr:9:hold": false,
       "pr:10:urgent": false,
       "pr:10:hold": true
     },
@@ -97,7 +80,7 @@
       "6": "8644477ab01a0581d5011d0d76d766a58cf4f9b9",
       "9": "4a450627c46f346c45265497b0faff757d4f159e"
     },
-    "readAt": "2026-12-06T01:42:36.966Z",
+    "readAt": "2026-12-06T01:43:06.823Z",
     "shownAt": {
       "6": "2026-12-06T00:24:11.820Z",
       "9": "2026-12-06T01:35:29.562Z"
@@ -110,7 +93,7 @@
   },
   "failures": 0,
   "commands": {
-    "since": "2026-12-06T01:37:27.299Z",
+    "since": "2026-12-06T01:37:57.803Z",
     "done": [
       7444878627,
       7448318152,
@@ -123,5 +106,5 @@
   "notified": [
     "pr:6:conflict:8644477ab01a0581d5011d0d76d766a58cf4f9b9"
   ],
-  "recheckStreak": 0
+  "recheckStreak": 1
 }

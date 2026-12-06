@@ -75,3 +75,5 @@
 === 2026-12-06 run 47594448136
 2026-12-06T01:42:29Z #9: approved by @ktaleb at 4a450627c46f
 2026-12-06T01:42:37Z watching CI run(s) 47594470658; the loop wakes when one finishes
+=== 2026-12-06 run 47594489309
+2026-12-06T01:43:07Z GitHub is still working out which PRs merge cleanly; looking again in a minute
