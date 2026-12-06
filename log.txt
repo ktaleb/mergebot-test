@@ -100,3 +100,6 @@
 2026-12-06T04:56:33Z #11: auto-approved at 38f382d2607e (switch on by @ktaleb)
 2026-12-06T04:56:37Z the board was edited during this run; the next run redraws it
 2026-12-06T04:56:43Z watching CI run(s) 47610634130; the loop wakes when one finishes
+=== 2026-12-06 run 47610627678
+2026-12-06T04:56:57Z train asked for by @ktaleb
+2026-12-06T04:57:08Z GitHub is still working out which PRs merge cleanly; looking again in a minute

@@ -23,28 +23,6 @@
       "fix": [],
       "fixAttempts": 0
     },
-    "11": {
-      "review": [
-        {
-          "head": "38f382d2607e2baa420f2945f4f0507e74e04479",
-          "at": "2026-12-06T04:35:01.474Z"
-        }
-      ],
-      "conflicts": [],
-      "fix": [],
-      "fixAttempts": 0
-    },
-    "12": {
-      "review": [
-        {
-          "head": "65565e8445caafd9dda028125a417fc61e509d17",
-          "at": "2026-12-06T04:35:02.981Z"
-        }
-      ],
-      "conflicts": [],
-      "fix": [],
-      "fixAttempts": 0
-    },
     "13": {
       "review": [],
       "conflicts": [],
@@ -52,24 +30,17 @@
       "fixAttempts": 0
     }
   },
-  "train": {
-    "branch": "mergebot/train",
-    "sha": "8dc79e13cf8a2c9c02721687d6c87313cd5dc901",
-    "base": "b6da107825dbbe0299285c5d269da0107da48522",
-    "prs": [
-      {
-        "number": 11,
-        "head": "38f382d2607e2baa420f2945f4f0507e74e04479"
-      },
-      {
-        "number": 12,
-        "head": "65565e8445caafd9dda028125a417fc61e509d17"
-      }
-    ],
-    "started": "2026-12-06T04:56:34.272Z"
-  },
+  "train": null,
   "queue": [],
   "departures": [
+    {
+      "at": "2026-12-06T04:57:02.470Z",
+      "prs": [
+        11,
+        12
+      ],
+      "sha": "8dc79e13cf8a2c9c02721687d6c87313cd5dc901"
+    },
     {
       "at": "2026-12-06T01:43:02.363Z",
       "prs": [
@@ -102,14 +73,12 @@
   ],
   "board": {
     "number": 2,
-    "lastHash": "b348a0b536716587f0cc6539946ad90a3fa05a113a2cbd1a0fb302fdbd5313af",
+    "lastHash": "054d49ba8f9d518d08ec150f5819262ee1657c42ce5641069c2ba4658e9a3fff",
     "lastTicks": {
       "ctl:pause": false,
       "ctl:run-now": false,
-      "ctl:auto-8h": true,
-      "ctl:auto-forever": false,
-      "pr:12:approve": false,
-      "pr:11:approve": false,
+      "ctl:auto-on": true,
+      "ctl:auto-seen": false,
       "pr:10:approve": false,
       "pr:13:urgent": false,
       "pr:13:hold": false
@@ -120,7 +89,7 @@
       "11": "38f382d2607e2baa420f2945f4f0507e74e04479",
       "12": "65565e8445caafd9dda028125a417fc61e509d17"
     },
-    "readAt": "2026-12-06T04:56:26.339Z",
+    "readAt": "2026-12-06T04:57:07.448Z",
     "shownAt": {
       "10": "2026-12-06T01:46:14.051Z",
       "11": "2026-12-06T04:36:04.408Z",
@@ -134,7 +103,7 @@
   },
   "failures": 0,
   "commands": {
-    "since": "2026-12-06T04:51:26.064Z",
+    "since": "2026-12-06T04:51:55.746Z",
     "done": [
       7444878627,
       7448318152,
@@ -153,7 +122,7 @@
   "notified": [
     "pr:10:approve:fcac1e48cc694ea46c082c3e9894e6e3b0d9d035"
   ],
-  "recheckStreak": 0,
+  "recheckStreak": 1,
   "auto": {
     "by": "ktaleb",
     "at": "2026-12-06T04:56:26.064Z",
