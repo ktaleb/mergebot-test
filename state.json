@@ -22,6 +22,18 @@
       ],
       "fix": [],
       "fixAttempts": 0
+    },
+    "9": {
+      "review": [],
+      "conflicts": [],
+      "fix": [],
+      "fixAttempts": 0
+    },
+    "10": {
+      "review": [],
+      "conflicts": [],
+      "fix": [],
+      "fixAttempts": 0
     }
   },
   "train": null,
@@ -52,19 +64,23 @@
   ],
   "board": {
     "number": 2,
-    "lastHash": "1045db8061f81019a42906b271ffd1133e1d90e0ff6c7985dde1976ea04e9219",
+    "lastHash": "4527ae10d6688c976b2784da0c5d660d13d4a83161bc7767e0c2a55374e25ed0",
     "lastTicks": {
       "ctl:pause": false,
       "ctl:run-now": false,
       "ctl:auto-8h": false,
       "ctl:auto-forever": false,
-      "pr:6:fix": false
+      "pr:6:fix": false,
+      "pr:9:urgent": false,
+      "pr:9:hold": false,
+      "pr:10:urgent": false,
+      "pr:10:hold": true
     },
     "heads": {
       "1": "d2bb5fcc341f94c60c21c35880a8c421eea6882d",
       "6": "8644477ab01a0581d5011d0d76d766a58cf4f9b9"
     },
-    "readAt": "2026-12-06T01:24:46.267Z",
+    "readAt": "2026-12-06T01:34:00.926Z",
     "shownAt": {
       "6": "2026-12-06T00:24:11.820Z"
     }
@@ -76,11 +92,12 @@
   },
   "failures": 0,
   "commands": {
-    "since": "2026-12-06T01:19:42.003Z",
+    "since": "2026-12-06T01:28:53.966Z",
     "done": [
       7444878627,
       7448318152,
-      7448859768
+      7448859768,
+      7449273398
     ]
   },
   "depMerged": [],
