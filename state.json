@@ -79,22 +79,21 @@
   ],
   "board": {
     "number": 2,
-    "lastHash": "fb61b747b41e30740663ae6b0e07100c2e0b9f85e1cd8b4b1411df868e6c2199",
+    "lastHash": "b1ad9b38572d43b1ee785592f008d0efd7789428468dd083596b3ee61ead39c4",
     "lastTicks": {
       "ctl:pause": false,
       "ctl:run-now": false,
       "ctl:auto-8h": false,
       "ctl:auto-forever": false,
+      "pr:6:fix": false,
       "pr:10:urgent": false,
-      "pr:10:hold": false,
-      "pr:6:urgent": false,
-      "pr:6:hold": false
+      "pr:10:hold": false
     },
     "heads": {
       "1": "d2bb5fcc341f94c60c21c35880a8c421eea6882d",
       "6": "8644477ab01a0581d5011d0d76d766a58cf4f9b9"
     },
-    "readAt": "2026-12-06T01:45:02.719Z",
+    "readAt": "2026-12-06T01:45:21.211Z",
     "shownAt": {
       "6": "2026-12-06T00:24:11.820Z"
     }
@@ -106,7 +105,7 @@
   },
   "failures": 0,
   "commands": {
-    "since": "2026-12-06T01:39:51.969Z",
+    "since": "2026-12-06T01:40:15.671Z",
     "done": [
       7444878627,
       7448318152,
@@ -117,6 +116,8 @@
   },
   "depMerged": [],
   "based": {},
-  "notified": [],
+  "notified": [
+    "pr:6:conflict:8644477ab01a0581d5011d0d76d766a58cf4f9b9"
+  ],
   "recheckStreak": 0
 }
