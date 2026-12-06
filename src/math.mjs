@@ -5,3 +5,4 @@ export function div(a, b) {
   if (b === 0) throw new RangeError('division by zero');
   return a / b;
 }
+export function mod(a, b) { return ((a % b) + b) % b; }
