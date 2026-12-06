@@ -52,20 +52,19 @@
   ],
   "board": {
     "number": 2,
-    "lastHash": "dc65d8bdd2ce6eeab1dee15eb7663ee99002dbad6c23cab0539ce15f340e1437",
+    "lastHash": "1045db8061f81019a42906b271ffd1133e1d90e0ff6c7985dde1976ea04e9219",
     "lastTicks": {
       "ctl:pause": false,
       "ctl:run-now": false,
       "ctl:auto-8h": false,
       "ctl:auto-forever": false,
-      "pr:6:urgent": false,
-      "pr:6:hold": false
+      "pr:6:fix": false
     },
     "heads": {
       "1": "d2bb5fcc341f94c60c21c35880a8c421eea6882d",
       "6": "8644477ab01a0581d5011d0d76d766a58cf4f9b9"
     },
-    "readAt": "2026-12-06T01:23:35.041Z",
+    "readAt": "2026-12-06T01:24:46.267Z",
     "shownAt": {
       "6": "2026-12-06T00:24:11.820Z"
     }
@@ -77,7 +76,7 @@
   },
   "failures": 0,
   "commands": {
-    "since": "2026-12-06T01:18:27.633Z",
+    "since": "2026-12-06T01:19:42.003Z",
     "done": [
       7444878627,
       7448318152,
@@ -86,6 +85,8 @@
   },
   "depMerged": [],
   "based": {},
-  "notified": [],
+  "notified": [
+    "pr:6:conflict:8644477ab01a0581d5011d0d76d766a58cf4f9b9"
+  ],
   "recheckStreak": 0
 }
