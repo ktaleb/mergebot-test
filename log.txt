@@ -106,3 +106,7 @@
 === 2026-12-06 run 47610654579
 2026-12-06T04:57:31Z GitHub is still working out which PRs merge cleanly; looking again in a minute
 === 2026-12-06 run 47610801573
+=== 2026-12-06 run 47611525646
+2026-12-06T05:07:51Z #13: moved to main, asked by @ktaleb
+2026-12-06T05:07:52Z #13: /mergebot move by @ktaleb
+2026-12-06T05:07:55Z #13: sent for a full review at e51b52683089
